@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        blockquote::before {
+        content: "“";
+        font-size: 24px;
+        color: gray;
+    }
+    blockquote::after {
+        content: "”";
+        font-size: 24px;
+        color: gray;
+    }
+    a::before {
+      content: "📂 ";
+    }
+    .new::after {
+        content: " 🔥";
+        color: red;
+    }
+    h2::before {
+        content: "";
+        display: inline-block;
+        width: 10px;
+        height: 20px;
+        border-radius: 8px;
+        background: orange;
+        margin-right: 8px;
+    }
+
+
+    </style>
+</head>
+<body>
+    <blockquote>Knowledge is power.</blockquote>
+    <a href="#">Download File</a>
+    <p class="new">New Product</p>
+    <h2>Features</h2>
+
+</body>
+</html>

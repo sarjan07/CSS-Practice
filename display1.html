@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            background-color: blue;
+            color: white;
+            padding: 10px;
+        }
+        span{
+            background-color: red;
+            padding: 10px;
+        }
+        p.e1{
+            display: none;
+        }
+        p.e2{
+            display: inline;
+        }
+        p.e3{
+            display: flex;
+        }
+        p.e4{
+            display: grid;
+        }
+    </style>
+</head>
+<body>
+    <h1>Display Properties</h1>
+
+    <h2>Display : none</h2>
+    <p class="e1">
+        <span>About us</span>
+        <span>Contact us</span>
+        <span>Home</span>
+        <span>Menu</span>
+    </p>
+
+    <h2>Display : inline</h2>
+    <p class="e2">
+        <span>About us</span>
+        <span>Contact us</span>
+        <!-- <span>Home</span> -->
+        <span>Menu</span>
+    </p>
+    <h2>Flex</h2>
+    <p class="e3">
+        <span>About us</span>
+        <span>Contact us</span>
+        <span>Home</span>
+        <span>Menu</span>
+    </p>
+    Grid
+    <p class="e4">
+        <span>About us</span>
+        <span>Contact us</span>
+        <span>Home</span>
+        <span>Menu</span>
+    </p>
+    <!-- <p>Lorem ipsum dolor sit amet consectetur <span class="e3">adipisicing</span> <span>Utquaevel</span> consequatur repellendus
+         corporis totam earum sed obcaecati odio. In quibusdam recusandae eum. Omnis possimus aspernatur sit vero, ullam error fuga officia reprehenderit.</p> -->
+</body>
+</html>

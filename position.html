@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.static {
+  position: static;
+  border: 3px solid #73AD21;
+}
+.p1{
+    position: relative;
+    border: 2px solid green;
+    margin-top: 15px;
+    height: 1000px;
+}
+.p2{
+    position: fixed;
+    border: 2px solid black;
+}
+</style>
+</head>
+<body>
+
+<h2>Using position: static;</h2>
+
+<p>An element with position: static; is always positioned according to the normal 
+flow of the page:</p>
+
+<div class="static">
+This div element has position: static;
+</div>
+
+<div class="p1">
+    <div class="p2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem excepturi, quas laboriosam mollitia quasi maxime alias reiciendis dolores ipsum animi illo qui? Dicta sequi necessitatibus tenetur nostrum deserunt quam consectetur molestiae. Aspernatur, minus.
+    </div>
+</div>
+</body>
+</html>
